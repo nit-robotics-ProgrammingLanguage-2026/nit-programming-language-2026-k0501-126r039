@@ -2,15 +2,15 @@
 
 int main(void)
 {
-    int input;
-    scanf("%d", &input);
-    if (0<=input && input<10)
-    {
-        printf("OK");
+    int x;
+    if (scanf("%d",&x)!=1){
+        return 1;
     }
-    else
-    {
-        printf("NG");
+    if (0<=x && x<10){
+    printf("OK\n");
+    }else{
+    printf("NG\n");
     }
+
     return 0;
 }
