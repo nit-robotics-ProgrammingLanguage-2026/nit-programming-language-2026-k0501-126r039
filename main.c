@@ -2,17 +2,14 @@
 
 int main(void)
 {
-    int num;
+    int x;
 
-    printf("数値を入力してください:");
-    scanf("%d",&num);
+    scanf("%d",&x);
 
-    if(num<0){
-        printf("範囲外\n");
-    }else if (num<=9){
-        printf("範囲内\n");
+    if(x>=0 && x <10){
+        printf("OK\n");
     }else{
-        printf("範囲外\n");
+        printf("NG\n");
     }
     
     return 0;
