@@ -7,7 +7,7 @@ int main(void)
     scanf("%d",&x);
 
     if(x>=0 && x <10){
-        printf("OK\n");
+        printf("OK\n");//teut
     }else{
         printf("NG\n");
     }
